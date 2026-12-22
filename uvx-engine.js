@@ -1,11 +1,11 @@
-/*! UniVirtuel — moteur d'interface pour MPskin Extend-HTML · v1.6.0
+/*! UniVirtuel — moteur d'interface pour MPskin Extend-HTML · v1.6.1
  *  © UniVirtuel. Chargé par une ligne dans l'Extend-HTML du skin, après la fiche client :
  *    <script>window.UVX_OPTIONS = { mode:'complet', introTitle:'…', charte:{couleur:'#…'}, contact:{…} };</script>
- *    <script src="https://cdn.jsdelivr.net/gh/<compte>/<dépôt>@v1.6.0/uvx-engine.js"></script>
+ *    <script src="https://cdn.jsdelivr.net/gh/<compte>/<dépôt>@v1.6.1/uvx-engine.js"></script>
  *  Le contenu vient des balises MPskin (catégorie « Contenus »). Console : UVX.version, UVX.destroy().
  */
 (function () {
-  var VERSION = '1.6.0';
+  var VERSION = '1.6.1';
   if (window.__UVX_BOOT) { console.warn('[UVX] moteur déjà chargé (v' + window.__UVX_BOOT + ')'); return; }
   window.__UVX_BOOT = VERSION;
 
@@ -1730,7 +1730,7 @@ html.uvx-deep .fancybox-container.open-fancybox-pano,html.uvx-deep .fancybox-con
     var hsUpdate = function () {
       if (!pose || !curSid) return;
       var f = host.querySelector('iframe.showcase'), size = { w: f.clientWidth, h: f.clientHeight };
-      var cs = cfg.sweepData[curSid], fl = cs && cs.floorInfo && cs.floorInfo.sequence;
+      var cs = cfg.sweepData && cfg.sweepData[curSid], fl = cs && cs.floorInfo && cs.floorInfo.sequence;   /* v1.6.1 : sweepData peut n'être pas encore chargé quand le SDK annonce la première position */
       dests.forEach(function (d) {
         var dist = Math.hypot(d.pos.x - pose.position.x, d.pos.y - pose.position.y, d.pos.z - pose.position.z);
         if (d.sid !== curSid && d.floor === fl && dist > OPTIONS.hotspotMin && dist < OPTIONS.hotspotMax) {
