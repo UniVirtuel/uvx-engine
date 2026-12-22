@@ -1,11 +1,11 @@
-/*! UniVirtuel — moteur d'interface pour MPskin Extend-HTML · v1.5.24
+/*! UniVirtuel — moteur d'interface pour MPskin Extend-HTML · v1.6.0
  *  © UniVirtuel. Chargé par une ligne dans l'Extend-HTML du skin, après la fiche client :
  *    <script>window.UVX_OPTIONS = { mode:'complet', introTitle:'…', charte:{couleur:'#…'}, contact:{…} };</script>
  *    <script src="https://cdn.jsdelivr.net/gh/<compte>/<dépôt>@v1.5.24/uvx-engine.js"></script>
  *  Le contenu vient des balises MPskin (catégorie « Contenus »). Console : UVX.version, UVX.destroy().
  */
 (function () {
-  var VERSION = '1.5.24';
+  var VERSION = '1.6.0';
   if (window.__UVX_BOOT) { console.warn('[UVX] moteur déjà chargé (v' + window.__UVX_BOOT + ')'); return; }
   window.__UVX_BOOT = VERSION;
 
@@ -94,7 +94,7 @@
       'Team building': 'Team building', 'Comité de direction': 'Board meeting', 'jauge indicative': 'approximate', 'Modifiable à tout moment': 'Can be changed at any time',
       'Vue d\'ensemble': 'Overview', '{z} univers · {n} espaces': '{z} areas · {n} spaces', '{n} pers.': '{n} ppl', '{e} ?': '{e}?',
       '✓ {c} {n} {p}': '✓ {c} {n} {p}', 'toutes configurations': 'all layouts', 'Découvrir {l}': 'Discover {l}', '{n} espaces · {z} univers': '{n} spaces · {z} areas',
-      '{k} espace pour {n} {u}': '{k} space for {n} {u}', '{k} espaces pour {n} {u}': '{k} spaces for {n} {u}', 'Aucun espace pour {n} {u}': 'No space for {n} {u}', ' — en table de conférence, {m} places au plus': ' — boardroom seats {m} at most', 'Facultatif — la visite s\'adapte à vos réponses': 'Optional — the tour adapts to your answers', 'Hébergement': 'Accommodation', 'avec hébergement': 'with accommodation', 'Dates envisagées': 'Preferred dates', 'Du': 'From', 'Au': 'To', 'facultatif': 'optional', 'Dates flexibles': 'Flexible dates', 'Envoyer la demande': 'Send the request', 'du {a} au {b}': 'from {a} to {b}', 'le {a}': 'on {a}', 'à préciser': 'to be confirmed', 'dates flexibles': 'flexible dates', 'Hébergement : {v}': 'Accommodation: {v}', 'oui': 'yes', 'non': 'no',
+      '{k} espace pour {n} {u}': '{k} space for {n} {u}', '{k} espaces pour {n} {u}': '{k} spaces for {n} {u}', 'Aucun espace pour {n} {u}': 'No space for {n} {u}', ' — en table de conférence, {m} places au plus': ' — boardroom seats {m} at most', 'Facultatif — la visite s\'adapte à vos réponses': 'Optional — the tour adapts to your answers', 'Hébergement': 'Accommodation', 'avec hébergement': 'with accommodation', 'Dates envisagées': 'Preferred dates', 'Du': 'From', 'Au': 'To', 'facultatif': 'optional', 'Dates flexibles': 'Flexible dates', 'Envoyer la demande': 'Send the request', 'du {a} au {b}': 'from {a} to {b}', 'le {a}': 'on {a}', 'à préciser': 'to be confirmed', 'dates flexibles': 'flexible dates', 'Société': 'Company', 'Société : {v}': 'Company: {v}', 'Questions auxquelles je n\'ai pas trouvé réponse :': 'Questions I could not find an answer to:', 'Langue de la visite : {v}': 'Tour language: {v}', '• + {n} autre espace (dans le lien ci-dessous)': '• + {n} more space (in the link below)', '• + {n} autres espaces (dans le lien ci-dessous)': '• + {n} more spaces (in the link below)', 'Hébergement : {v}': 'Accommodation: {v}', 'oui': 'yes', 'non': 'no',
       ' en {c}': ' · {c}', ' — au plus {m}': ' — {m} at most', 'les plus grandes capacités · ': 'largest capacities · ', 'd\'après les capacités indiquées par {l}': 'based on the capacities provided by {l}',
       'Voir les {n} espaces →': 'See all {n} spaces →', 'Une question ? Écrire à {nom} →': 'A question? Write to {nom} →', 'couverts': 'covers', 'places': 'seats',
       'Retirer': 'Remove', 'Ajouter d\'autres espaces': 'Add more spaces', 'Ajoutez les espaces qui vous intéressent depuis leur fiche (♡ « {a} »). Votre sélection est ensuite envoyée en un clic à l\'équipe commerciale, qui vous adresse une proposition.':
@@ -131,7 +131,7 @@
       'Team building': 'Team building', 'Comité de direction': 'Comité de dirección', 'jauge indicative': 'orientativo', 'Modifiable à tout moment': 'Modificable en cualquier momento',
       'Vue d\'ensemble': 'Vista general', '{z} univers · {n} espaces': '{z} zonas · {n} espacios', '{n} pers.': '{n} pers.', '{e} ?': '¿{e}?',
       '✓ {c} {n} {p}': '✓ {c} {n} {p}', 'toutes configurations': 'todos los montajes', 'Découvrir {l}': 'Descubrir {l}', '{n} espaces · {z} univers': '{n} espacios · {z} zonas',
-      '{k} espace pour {n} {u}': '{k} espacio para {n} {u}', '{k} espaces pour {n} {u}': '{k} espacios para {n} {u}', 'Aucun espace pour {n} {u}': 'Ningún espacio para {n} {u}', ' — en table de conférence, {m} places au plus': ' — en mesa imperial, {m} plazas como máximo', 'Facultatif — la visite s\'adapte à vos réponses': 'Opcional — la visita se adapta a sus respuestas', 'Hébergement': 'Alojamiento', 'avec hébergement': 'con alojamiento', 'Dates envisagées': 'Fechas previstas', 'Du': 'Del', 'Au': 'Al', 'facultatif': 'opcional', 'Dates flexibles': 'Fechas flexibles', 'Envoyer la demande': 'Enviar la solicitud', 'du {a} au {b}': 'del {a} al {b}', 'le {a}': 'el {a}', 'à préciser': 'por confirmar', 'dates flexibles': 'fechas flexibles', 'Hébergement : {v}': 'Alojamiento: {v}', 'oui': 'sí', 'non': 'no',
+      '{k} espace pour {n} {u}': '{k} espacio para {n} {u}', '{k} espaces pour {n} {u}': '{k} espacios para {n} {u}', 'Aucun espace pour {n} {u}': 'Ningún espacio para {n} {u}', ' — en table de conférence, {m} places au plus': ' — en mesa imperial, {m} plazas como máximo', 'Facultatif — la visite s\'adapte à vos réponses': 'Opcional — la visita se adapta a sus respuestas', 'Hébergement': 'Alojamiento', 'avec hébergement': 'con alojamiento', 'Dates envisagées': 'Fechas previstas', 'Du': 'Del', 'Au': 'Al', 'facultatif': 'opcional', 'Dates flexibles': 'Fechas flexibles', 'Envoyer la demande': 'Enviar la solicitud', 'du {a} au {b}': 'del {a} al {b}', 'le {a}': 'el {a}', 'à préciser': 'por confirmar', 'dates flexibles': 'fechas flexibles', 'Société': 'Empresa', 'Société : {v}': 'Empresa: {v}', 'Questions auxquelles je n\'ai pas trouvé réponse :': 'Preguntas sin respuesta encontrada:', 'Langue de la visite : {v}': 'Idioma de la visita: {v}', '• + {n} autre espace (dans le lien ci-dessous)': '• + {n} espacio más (en el enlace de abajo)', '• + {n} autres espaces (dans le lien ci-dessous)': '• + {n} espacios más (en el enlace de abajo)', 'Hébergement : {v}': 'Alojamiento: {v}', 'oui': 'sí', 'non': 'no',
       ' en {c}': ' en {c}', ' — au plus {m}': ' — {m} como máximo', 'les plus grandes capacités · ': 'mayores capacidades · ', 'd\'après les capacités indiquées par {l}': 'según las capacidades indicadas por {l}',
       'Voir les {n} espaces →': 'Ver los {n} espacios →', 'Une question ? Écrire à {nom} →': '¿Una pregunta? Escribir a {nom} →', 'couverts': 'cubiertos', 'places': 'plazas',
       'Retirer': 'Quitar', 'Ajouter d\'autres espaces': 'Añadir más espacios', 'Ajoutez les espaces qui vous intéressent depuis leur fiche (♡ « {a} »). Votre sélection est ensuite envoyée en un clic à l\'équipe commerciale, qui vous adresse une proposition.':
@@ -168,7 +168,7 @@
       'Team building': 'Teambuilding', 'Comité de direction': 'Vorstandssitzung', 'jauge indicative': 'Richtwert', 'Modifiable à tout moment': 'Jederzeit änderbar',
       'Vue d\'ensemble': 'Überblick', '{z} univers · {n} espaces': '{z} Bereiche · {n} Räume', '{n} pers.': '{n} Pers.', '{e} ?': '{e}?',
       '✓ {c} {n} {p}': '✓ {c} {n} {p}', 'toutes configurations': 'alle Bestuhlungen', 'Découvrir {l}': '{l} entdecken', '{n} espaces · {z} univers': '{n} Räume · {z} Bereiche',
-      '{k} espace pour {n} {u}': '{k} Raum für {n} {u}', '{k} espaces pour {n} {u}': '{k} Räume für {n} {u}', 'Aucun espace pour {n} {u}': 'Kein Raum für {n} {u}', ' — en table de conférence, {m} places au plus': ' — als Blocktafel höchstens {m} Plätze', 'Facultatif — la visite s\'adapte à vos réponses': 'Optional — der Rundgang passt sich Ihren Antworten an', 'Hébergement': 'Übernachtung', 'avec hébergement': 'mit Übernachtung', 'Dates envisagées': 'Gewünschte Termine', 'Du': 'Von', 'Au': 'Bis', 'facultatif': 'optional', 'Dates flexibles': 'Termine flexibel', 'Envoyer la demande': 'Anfrage senden', 'du {a} au {b}': 'vom {a} bis {b}', 'le {a}': 'am {a}', 'à préciser': 'noch offen', 'dates flexibles': 'Termine flexibel', 'Hébergement : {v}': 'Übernachtung: {v}', 'oui': 'ja', 'non': 'nein',
+      '{k} espace pour {n} {u}': '{k} Raum für {n} {u}', '{k} espaces pour {n} {u}': '{k} Räume für {n} {u}', 'Aucun espace pour {n} {u}': 'Kein Raum für {n} {u}', ' — en table de conférence, {m} places au plus': ' — als Blocktafel höchstens {m} Plätze', 'Facultatif — la visite s\'adapte à vos réponses': 'Optional — der Rundgang passt sich Ihren Antworten an', 'Hébergement': 'Übernachtung', 'avec hébergement': 'mit Übernachtung', 'Dates envisagées': 'Gewünschte Termine', 'Du': 'Von', 'Au': 'Bis', 'facultatif': 'optional', 'Dates flexibles': 'Termine flexibel', 'Envoyer la demande': 'Anfrage senden', 'du {a} au {b}': 'vom {a} bis {b}', 'le {a}': 'am {a}', 'à préciser': 'noch offen', 'dates flexibles': 'Termine flexibel', 'Société': 'Unternehmen', 'Société : {v}': 'Unternehmen: {v}', 'Questions auxquelles je n\'ai pas trouvé réponse :': 'Fragen, auf die ich keine Antwort gefunden habe:', 'Langue de la visite : {v}': 'Sprache des Rundgangs: {v}', '• + {n} autre espace (dans le lien ci-dessous)': '• + {n} weiterer Raum (im Link unten)', '• + {n} autres espaces (dans le lien ci-dessous)': '• + {n} weitere Räume (im Link unten)', 'Hébergement : {v}': 'Übernachtung: {v}', 'oui': 'ja', 'non': 'nein',
       ' en {c}': ' · {c}', ' — au plus {m}': ' — höchstens {m}', 'les plus grandes capacités · ': 'größte Kapazitäten · ', 'd\'après les capacités indiquées par {l}': 'laut den Kapazitätsangaben von {l}',
       'Voir les {n} espaces →': 'Alle {n} Räume ansehen →', 'Une question ? Écrire à {nom} →': 'Eine Frage? An {nom} schreiben →', 'couverts': 'Gedecke', 'places': 'Plätze',
       'Retirer': 'Entfernen', 'Ajouter d\'autres espaces': 'Weitere Räume hinzufügen', 'Ajoutez les espaces qui vous intéressent depuis leur fiche (♡ « {a} »). Votre sélection est ensuite envoyée en un clic à l\'équipe commerciale, qui vous adresse une proposition.':
@@ -205,7 +205,7 @@
       'Team building': 'Teambuilding', 'Comité de direction': 'Directiecomité', 'jauge indicative': 'indicatief', 'Modifiable à tout moment': 'Altijd aan te passen',
       'Vue d\'ensemble': 'Overzicht', '{z} univers · {n} espaces': '{z} zones · {n} ruimtes', '{n} pers.': '{n} pers.', '{e} ?': '{e}?',
       '✓ {c} {n} {p}': '✓ {c} {n} {p}', 'toutes configurations': 'alle opstellingen', 'Découvrir {l}': 'Ontdek {l}', '{n} espaces · {z} univers': '{n} ruimtes · {z} zones',
-      '{k} espace pour {n} {u}': '{k} ruimte voor {n} {u}', '{k} espaces pour {n} {u}': '{k} ruimtes voor {n} {u}', 'Aucun espace pour {n} {u}': 'Geen ruimte voor {n} {u}', ' — en table de conférence, {m} places au plus': ' — in boardroom-opstelling maximaal {m} plaatsen', 'Facultatif — la visite s\'adapte à vos réponses': 'Optioneel — de rondleiding past zich aan uw antwoorden aan', 'Hébergement': 'Overnachting', 'avec hébergement': 'met overnachting', 'Dates envisagées': 'Gewenste data', 'Du': 'Van', 'Au': 'Tot', 'facultatif': 'optioneel', 'Dates flexibles': 'Flexibele data', 'Envoyer la demande': 'Aanvraag versturen', 'du {a} au {b}': 'van {a} tot {b}', 'le {a}': 'op {a}', 'à préciser': 'nog te bepalen', 'dates flexibles': 'flexibele data', 'Hébergement : {v}': 'Overnachting: {v}', 'oui': 'ja', 'non': 'nee',
+      '{k} espace pour {n} {u}': '{k} ruimte voor {n} {u}', '{k} espaces pour {n} {u}': '{k} ruimtes voor {n} {u}', 'Aucun espace pour {n} {u}': 'Geen ruimte voor {n} {u}', ' — en table de conférence, {m} places au plus': ' — in boardroom-opstelling maximaal {m} plaatsen', 'Facultatif — la visite s\'adapte à vos réponses': 'Optioneel — de rondleiding past zich aan uw antwoorden aan', 'Hébergement': 'Overnachting', 'avec hébergement': 'met overnachting', 'Dates envisagées': 'Gewenste data', 'Du': 'Van', 'Au': 'Tot', 'facultatif': 'optioneel', 'Dates flexibles': 'Flexibele data', 'Envoyer la demande': 'Aanvraag versturen', 'du {a} au {b}': 'van {a} tot {b}', 'le {a}': 'op {a}', 'à préciser': 'nog te bepalen', 'dates flexibles': 'flexibele data', 'Société': 'Bedrijf', 'Société : {v}': 'Bedrijf: {v}', 'Questions auxquelles je n\'ai pas trouvé réponse :': 'Vragen waarop ik geen antwoord vond:', 'Langue de la visite : {v}': 'Taal van de rondleiding: {v}', '• + {n} autre espace (dans le lien ci-dessous)': '• + {n} andere ruimte (in de link hieronder)', '• + {n} autres espaces (dans le lien ci-dessous)': '• + {n} andere ruimtes (in de link hieronder)', 'Hébergement : {v}': 'Overnachting: {v}', 'oui': 'ja', 'non': 'nee',
       ' en {c}': ' · {c}', ' — au plus {m}': ' — maximaal {m}', 'les plus grandes capacités · ': 'grootste capaciteiten · ', 'd\'après les capacités indiquées par {l}': 'volgens de capaciteiten opgegeven door {l}',
       'Voir les {n} espaces →': 'Bekijk de {n} ruimtes →', 'Une question ? Écrire à {nom} →': 'Een vraag? Schrijf naar {nom} →', 'couverts': 'couverts', 'places': 'plaatsen',
       'Retirer': 'Verwijderen', 'Ajouter d\'autres espaces': 'Meer ruimtes toevoegen', 'Ajoutez les espaces qui vous intéressent depuis leur fiche (♡ « {a} »). Votre sélection est ensuite envoyée en un clic à l\'équipe commerciale, qui vous adresse une proposition.':
@@ -812,6 +812,8 @@ body.uvx-bare #uvx-back .uvx-floor{opacity:0}
 #uvx .v-dates input[type=date]{width:100%;min-width:0;height:44px;border-radius:12px;border:0!important;background:rgba(var(--uvx-fg-rgb),.1)!important;color:var(--uvx-fg);font:500 14px var(--uvx-font);padding:0 10px;box-sizing:border-box;-webkit-appearance:none;appearance:none;outline:0}
 #uvx .v-dates .fx{display:flex;align-items:center;gap:8px;margin-top:10px;font-size:12.5px;opacity:.85;cursor:pointer}
 #uvx .v-dates .fx input{width:16px;height:16px;margin:0;accent-color:var(--uvx-sheet)}
+#uvx .v-dates .soc{display:flex;flex-direction:column;gap:4px;font-size:11.5px;opacity:.9;margin-top:10px}
+#uvx .v-dates .soc input{width:100%;min-width:0;height:44px;border-radius:12px;border:0!important;background:rgba(var(--uvx-fg-rgb),.1)!important;color:var(--uvx-fg);font:500 14px var(--uvx-font);padding:0 12px;box-sizing:border-box;-webkit-appearance:none;appearance:none;outline:0}
 @media (max-width:760px){
  #uvx .v-brief{place-items:end center;padding:10px 0}
  #uvx .v-brief .in{width:calc(100vw - 20px);max-height:calc(100% - 20px);overflow:auto;padding:18px 18px 0;box-sizing:border-box;border-radius:22px;-webkit-overflow-scrolling:touch}
@@ -2120,6 +2122,32 @@ html.uvx-deep .fancybox-container.open-fancybox-pano,html.uvx-deep .fancybox-con
     try { rep = JSON.parse(localStorage.getItem(LSR) || '[]'); brief = JSON.parse(localStorage.getItem(LSB) || 'null'); } catch (e) {}
     if (demo) { rep = []; brief = null; try { localStorage.removeItem(LSR); localStorage.removeItem(LSB); } catch (e) {} }
     function save() { try { localStorage.setItem(LSR, JSON.stringify(rep)); localStorage.setItem(LSB, JSON.stringify(brief)); } catch (e) {} }
+    /* v1.6 : lien de restauration du repérage — le mail « Demander une proposition » porte l'adresse de la visite
+       suivie de « #uvx1=… » (repérage + brief encodés). L'équipe commerciale clique et retrouve la sélection exacte
+       du visiteur. Le fragment est utilisé plutôt que la chaîne de requête, que le moteur réécrit déjà (ss/sr). */
+    function b64e(s) { try { return btoa(unescape(encodeURIComponent(s))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, ''); } catch (e) { return ''; } }
+    function b64d(s) { try { s = s.replace(/-/g, '+').replace(/_/g, '/'); while (s.length % 4) s += '='; return decodeURIComponent(escape(atob(s))); } catch (e) { return ''; } }
+    /* Format compact « 1;nom|nom|… ;n~format~heb~d1~d2~flex~societe » : deux fois plus court qu'un JSON encodé,
+       ce qui compte parce qu'Outlook (bureau) coupe un mailto vers 2 033 caractères. La zone de chaque espace
+       n'est pas transportée : elle est retrouvée dans le menu au moment de la restitution. */
+    function repLink() {
+      if (!rep.length) return '';
+      var b = brief || {}, sep = function (s) { return String(s == null ? '' : s).replace(/[;|~]/g, ' '); };
+      var p = b64e('1;' + rep.map(function (x) { return sep(x.n); }).join('|') + ';' +
+        [b.n || '', sep(b.f), b.h ? 1 : '', b.d1 || '', b.d2 || '', b.fx ? 1 : '', sep(b.soc)].join('~'));
+      return p ? location.origin + location.pathname + '#uvx1=' + p : '';
+    }
+    var RESTORED = false;
+    (function () {
+      var m = /[#&]uvx1=([A-Za-z0-9_-]+)/.exec(location.hash || ''); if (!m) return;
+      var s = b64d(m[1]); if (!s) return;
+      var p = s.split(';'); if (p[0] !== '1' || !p[1]) return;
+      rep = p[1].split('|').filter(Boolean).map(function (n) { return { n: n, z: '' }; });
+      if (!rep.length) return;
+      var q = (p[2] || '').split('~');
+      brief = { n: +q[0] || null, f: q[1] || '', h: q[2] === '1', d1: q[3] || '', d2: q[4] || '', fx: q[5] === '1', soc: q[6] || '' };
+      save(); RESTORED = true;
+    })();
     var SV = {
       search: '<svg class="v-svg" viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><path d="M20 20l-3.5-3.5"/></svg>',
       map: '<svg class="v-svg" viewBox="0 0 24 24"><path d="M9 4L3 6v14l6-2 6 2 6-2V4l-6 2z"/><path d="M9 4v14M15 6v14"/></svg>',
@@ -2507,7 +2535,8 @@ html.uvx-deep .fancybox-container.open-fancybox-pano,html.uvx-deep .fancybox-con
     }
 
     /* ---- Mon repérage → demande de proposition (e-mail prérempli à l'équipe commerciale du lieu) ---- */
-    function repSteps() { return rep.map(function (r) { return { r: r, st: stepByName(r.n) }; }); }
+    /* v1.6 : un repérage restitué par lien ne transporte pas les zones — on les retrouve dans le menu. */
+    function repSteps() { return rep.map(function (r) { var st = stepByName(r.n); if (!r.z && st) r.z = zoneOf(st) || ''; return { r: r, st: st }; }); }
     function openRep() {
       closeAll(repP);
       repP.querySelector('.v-eb').textContent = LIEU;
@@ -2524,7 +2553,9 @@ html.uvx-deep .fancybox-container.open-fancybox-pano,html.uvx-deep .fancybox-con
       var f = repP.querySelector('.foot'), c = OPTIONS.contact;
       var b0 = brief || {}, td = new Date(Date.now() - new Date().getTimezoneOffset() * 6e4).toISOString().slice(0, 10);
       f.innerHTML = rep.length && c && c.email ? '<div class="v-dates"><div class="t">' + esc(T('Dates envisagées')) + '</div><div class="row"><label><span>' + esc(T('Du')) + '</span><input type="date" class="d1" min="' + td + '" value="' + esc(b0.d1 || '') + '"></label><label><span>' + esc(T('Au')) + ' <i style="opacity:.6;font-style:normal">(' + esc(T('facultatif')) + ')</i></span><input type="date" class="d2" min="' + td + '" value="' + esc(b0.d2 || '') + '"></label></div>' +
-        '<label class="fx"><input type="checkbox" class="fxc"' + (b0.fx ? ' checked' : '') + '>' + esc(T('Dates flexibles')) + '</label></div>' +
+        '<label class="fx"><input type="checkbox" class="fxc"' + (b0.fx ? ' checked' : '') + '>' + esc(T('Dates flexibles')) + '</label>' +
+        /* v1.6 : société, facultative, demandée à l'envoi seulement — jamais à l'entrée de la visite */
+        '<label class="soc"><span>' + esc(T('Société')) + ' <i style="opacity:.6;font-style:normal">(' + esc(T('facultatif')) + ')</i></span><input type="text" class="socx" maxlength="60" autocomplete="organization" value="' + esc(b0.soc || '') + '"></label></div>' +
         '<button class="v-btn p v-ask" type="button">' + esc(LB.proposer) + '</button><a class="v-btn p v-send" style="display:none" href="#">' + esc(T('Envoyer la demande')) + '</a><div class="s">' + esc(T('Envoyé à {nom}', { nom: c.nom || T("l'équipe commerciale") })) + (c.libelle ? ' · ' + esc(c.libelle) : '') + '</div>' : '';
       /* v1.5.5 (Mickaël) : accès direct au catalogue depuis le repérage — bouton principal quand il est vide, lien discret sinon */
       f.insertAdjacentHTML(rep.length ? 'beforeend' : 'afterbegin', rep.length ?
@@ -2535,16 +2566,35 @@ html.uvx-deep .fancybox-container.open-fancybox-pano,html.uvx-deep .fancybox-con
       var dz = f.querySelector('.v-dates'), ask = f.querySelector('.v-ask'), snd = f.querySelector('.v-send');
       if (dz) {
         var upd = function () { var o = brief || { n: null, f: '' }; o.d1 = dz.querySelector('.d1').value; o.d2 = dz.querySelector('.d2').value; o.fx = dz.querySelector('.fxc').checked;
+          var sx = dz.querySelector('.socx'); o.soc = sx ? sx.value.trim().slice(0, 60) : '';
           if (o.d1 && o.d2 && o.d2 < o.d1) { o.d2 = ''; dz.querySelector('.d2').value = ''; } dz.querySelector('.d2').min = o.d1 || td; brief = o; save(); snd.href = proposal(); };
         dz.addEventListener('change', upd); dz.addEventListener('input', upd);
         ask.onclick = function () { tick(); dz.classList.add('on'); ask.style.display = 'none'; snd.style.display = ''; snd.href = proposal(); repP.querySelector('.ls').scrollTop = 1e6; };
         snd.onclick = function () { tick(); upd(); };
       }
     }
+    /* v1.6 — budget de longueur. Outlook (bureau) coupe un mailto vers 2 033 caractères une fois encodé, et
+       un repérage d'une dizaine d'espaces le dépassait déjà avant la v1.6. On construit donc le mail à sept
+       niveaux de détail et on retient le premier qui tient sous 1 950 caractères. Ordre de sacrifice, du moins
+       utile au plus utile : les questions, le détail des capacités, les zones, puis la longueur de la liste
+       elle-même — le lien de restauration porte de toute façon le repérage entier, et il ne tombe qu'au tout
+       dernier niveau, parce que c'est ce que le mail apporte de plus précieux. */
+    var MAILTO_MAX = 1950, CAPL = { 4: 8, 5: 5, 6: 3 };
     function proposal() {
+      for (var niv = 0; niv < 7; niv++) { var m = proposalAt(niv); if (m.length <= MAILTO_MAX) return m; }
+      return proposalAt(7);
+    }
+    function proposalAt(niv) {
       var c = OPTIONS.contact || {}, n = brief && brief.n, f = brief && brief.f;
-      var list = repSteps().map(function (x) { var cc = x.st && caps(x.st); return '• ' + x.r.n + (x.r.z ? ' (' + x.r.z + ')' : '') + (cc && capLine(cc) ? ' — ' + capLine(cc) : ''); }).join('\n');
-      var subj, body, url = location.origin + location.pathname;
+      var all = repSteps(), cap = CAPL[Math.min(niv, 6)] || all.length, reste = Math.max(0, all.length - cap);
+      var list = all.slice(0, cap).map(function (x) {
+        var cc = x.st && caps(x.st), cl = cc && capLine(cc) || '';
+        if (niv >= 2 && cl) cl = cl.split(/,\s*/)[0];          /* une seule configuration */
+        return '• ' + x.r.n + (niv < 3 && x.r.z ? ' (' + x.r.z + ')' : '') + (cl ? ' — ' + cl : '');
+      }).join('\n');
+      if (reste) list += '\n' + Tn(reste, '• + {n} autre espace (dans le lien ci-dessous)', '• + {n} autres espaces (dans le lien ci-dessous)');
+      /* v1.6 : l'adresse portée par le mail restaure le repérage et le brief chez la personne qui l'ouvre */
+      var subj, body, plain = location.origin + location.pathname, url = (niv >= 7 ? '' : repLink()) || plain;
       if (LANG === 'en') {
         subj = 'Site inspection — ' + (f || 'proposal request') + (n ? ', ' + n + ' participants' : '');
         body = 'Hello,\n\nI am planning ' + (f ? 'a ' + f.toLowerCase() : 'an event') + (n ? ' for ' + n + ' participants' : '') + ' and have shortlisted in your virtual tour:\n' + list +
@@ -2572,7 +2622,21 @@ html.uvx-deep .fancybox-container.open-fancybox-pano,html.uvx-deep .fancybox-con
       var b = brief || {}, fd = function (d) { var p = String(d).split('-'); return p.length === 3 ? p[2] + '/' + p[1] + '/' + p[0] : d; };
       var dt = b.d1 ? (b.d2 && b.d2 !== b.d1 ? T('du {a} au {b}', { a: fd(b.d1), b: fd(b.d2) }) : T('le {a}', { a: fd(b.d1) })) : T('à préciser');
       if (b.fx && b.d1) dt += ' (' + T('dates flexibles') + ')';
-      body = body.replace(/(Dates envisagées :|Preferred dates:|Fechas previstas:|Gewünschte Termine:|Gewenste data:) \n/, function (m, l) { return (HASHEB && b.h ? T('Hébergement : {v}', { v: T('oui') }) + '\n' : '') + l + ' ' + dt + '\n'; });
+      /* v1.6 : questions restées sans réponse — déjà enregistrées par la FAQ (uvx-faq-miss), rien n'est demandé
+         au visiteur. Les quatre dernières, dédoublonnées, tronquées ; formulées de son point de vue. */
+      var qs = '';
+      try {
+        if (niv >= 1) throw 0;
+        var seenQ = {}, QA = JSON.parse(localStorage.getItem('uvx-faq-miss') || '[]');
+        QA = QA.filter(function (x) { var k = String(x && x.q || '').trim().toLowerCase(); if (!k || seenQ[k]) return false; seenQ[k] = 1; return true; }).slice(-4);
+        if (QA.length) qs = '\n' + T('Questions auxquelles je n\'ai pas trouvé réponse :') + '\n' +
+          QA.map(function (x) { var q = String(x.q).trim().replace(/\s+/g, ' '); return '• ' + (q.length > 110 ? q.slice(0, 110) + '…' : q); }).join('\n') + '\n';
+      } catch (e) {}
+      body = body.replace(/(Dates envisagées :|Preferred dates:|Fechas previstas:|Gewünschte Termine:|Gewenste data:) \n/, function (m, l) {
+        return (b.soc ? T('Société : {v}', { v: b.soc }) + '\n' : '') +
+          (HASHEB && b.h ? T('Hébergement : {v}', { v: T('oui') }) + '\n' : '') + l + ' ' + dt + '\n' + qs; });
+      /* v1.6 : la langue dans laquelle la visite a été faite, pour que la réponse parte dans la bonne */
+      body += '— ' + T('Langue de la visite : {v}', { v: ({ fr: 'Français', en: 'English', de: 'Deutsch', es: 'Español', nl: 'Nederlands', it: 'Italiano' }[LANG] || LANG.toUpperCase()) }) + '\n';
       return 'mailto:' + (c.envoi || c.email || '') + '?subject=' + encodeURIComponent(subj) + '&body=' + encodeURIComponent(body);
     }
 
@@ -2662,6 +2726,24 @@ html.uvx-deep .fancybox-container.open-fancybox-pano,html.uvx-deep .fancybox-con
       var o = !!document.querySelector('.fancybox-container.open-fancybox-pano'); if (o) popWas = true;
       else if (popWas) { clearInterval(briefIv); briefIv = null; briefSoon(); } }, 500); }
     else if (briefAuto && !(OPTIONS.intro && !window.__UVX_NOINTRO)) setTimeout(briefSoon, 1200);
+    /* v1.6 : arrivée par un lien de restauration → le repérage s'ouvre de lui-même, une seule fois,
+       après la vue aérienne ou l'écran d'accueil (jamais par-dessus ce que la personne a déjà ouvert). */
+    if (RESTORED && !window.__UVX_NOINTRO) {
+      var repSoon = function () { setTimeout(function () {
+        var busy = [ft, repP, cat, plan].some(function (p) { return p.classList.contains('on'); }) || ans.classList.contains('on') || document.activeElement === askIn || br.classList.contains('on');
+        if (!busy) openRep(); }, 900); };
+      var ecran = function () { return !!document.querySelector('.fancybox-container.open-fancybox-pano') || !!root.querySelector('.uvx-intro'); };
+      if (aero || (OPTIONS.intro && !window.__UVX_NOINTRO)) {
+        /* on attend que l'écran d'entrée (vue aérienne ou accueil) soit apparu PUIS refermé ; il n'existe pas
+           encore au moment où ce code s'exécute, d'où l'attente de son apparition avant celle de sa fermeture. */
+        var vu = false, iv = setInterval(function () {
+          if (ecran()) { vu = true; return; }
+          if (!vu) return;
+          clearInterval(iv); iv = null; repSoon();
+        }, 500);
+        setTimeout(function () { if (iv) { clearInterval(iv); iv = null; if (!ecran()) repSoon(); } }, 45000);
+      } else setTimeout(repSoon, 1200);
+    }
     /* v1.5.1 : un espace présent dans plusieurs rubriques du menu (ou vu sous plusieurs angles) ne compte qu'une fois —
        même chiffre partout (accueil, barre du bas, catalogue). */
     function nbEspaces() { var seen = {}; flat().forEach(function (st) { seen[key(st.parts.name)] = 1; }); return Object.keys(seen).length; }
